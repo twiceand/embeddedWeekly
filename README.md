@@ -1,1 +1,7 @@
 # embeddedWeekly
+
+## 报告
+
+- reports/2026-12-15-section2.md
+- reports/2026-12-15-section2-1057.md
+- reports/2026-12-16-section2.md
