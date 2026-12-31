@@ -16,3 +16,4 @@
 - reports/2026-12-28-section2.md
 - reports/2026-12-29-section2.md
 - reports/2026-12-30-section2.md
+- reports/2026-12-31-section2.md
