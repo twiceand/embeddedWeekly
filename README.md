@@ -18,3 +18,4 @@
 - reports/2026-12-30-section2.md
 - reports/2026-12-31-section2.md
 - reports/2027-01-01-section2.md
+- reports/2027-01-02-section2.md
